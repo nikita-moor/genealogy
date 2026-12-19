@@ -52,6 +52,7 @@
 {"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.608236,52.229748],[83.656567,52.249916]]}},
 {"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[82.780069,55.342167],[82.509044,55.085618]]}},
 {"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.666371,52.392305],[83.716346,52.451775]]}},
-{"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.716346,52.451775],[83.191712,52.053959]]}}
+{"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.716346,52.451775],[83.191712,52.053959]]}},
+{"type":"Feature","properties":{"family":"суз"},"geometry":{"type":"LineString","coordinates":[[80.04715,53.30208],[80.774381,53.26671]]}}
 ]
 }
