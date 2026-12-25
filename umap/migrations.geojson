@@ -55,6 +55,8 @@
 {"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.716346,52.451775],[83.191712,52.053959]]}},
 {"type":"Feature","properties":{"family":"суз"},"geometry":{"type":"LineString","coordinates":[[80.04715,53.30208],[80.774381,53.26671]]}},
 {"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[83.2567855,53.5503528],[82.705023,52.955612]]}},
-{"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[82.705023,52.955612],[83.666371,52.392305]]}}
+{"type":"Feature","properties":{"family":"чаус"},"geometry":{"type":"LineString","coordinates":[[82.705023,52.955612],[83.666371,52.392305]]}},
+{"type":"Feature","properties":{"family":null},"geometry":{"type":"LineString","coordinates":[[86.531325,48.84499],[85.88779,49.222639]]}},
+{"type":"Feature","properties":{"family":null},"geometry":{"type":"LineString","coordinates":[[85.88779,49.222639],[84.856757,49.208357]]}}
 ]
 }
